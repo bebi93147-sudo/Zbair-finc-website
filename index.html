@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Business website</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,sans-serif;color:#17283a;background:#f5f7fa}header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:18px 6%;background:white}strong{font-size:1.3rem}nav{display:flex;gap:20px}a{color:inherit}nav a{text-decoration:none}.hero{padding:100px 7%;color:white;background:linear-gradient(90deg,rgba(12,29,48,.94),rgba(12,29,48,.55)),url(https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1400&q=75) center/cover}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.1;margin:12px 0}h2{font-size:2rem;color:#173e56}p{max-width:65ch}.btn{display:inline-block;background:#087e83;color:white;text-decoration:none;padding:12px 22px;border-radius:9px;margin:8px 8px 0 0;font-weight:600}.btn:hover{background:#075c61;transform:translateY(-2px)}section{padding:48px 7%}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}.card{background:white;padding:24px;border-radius:16px;box-shadow:0 5px 20px #17283a12}.contact{background:#e5eff2;overflow-wrap:anywhere}footer{padding:20px 7%;background:#173047;color:white}a:focus-visible{outline:3px solid #e5a000}.hero>div{animation:up .7s ease}@keyframes up{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@media(max-width:600px){.hero{padding:65px 6%}section{padding:32px 6%}nav{gap:12px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><strong data-name></strong><nav><a href="#about">About</a><a href="#services">Services</a><a href="#returns">Returns</a><a href="#contact">Contact</a></nav></header>
+<main><section class="hero"><div><span>Online commerce</span><h1 data-name></h1><p>Online retail and e-commerce business.</p><a class="btn" href="#services">Explore services</a><a class="btn" href="#contact">Contact us</a></div></section>
+<section id="about"><h2>About us</h2><p id="aboutText"></p></section>
+<section id="services"><h2>Our services</h2><div class="cards"><article class="card"><h3>E-commerce</h3><p>Online retail and product sales.</p></article><article class="card"><h3>Customer enquiries</h3><p>Get in touch with questions about our business.</p></article></div></section>
+<section id="returns"><h2>Return &amp; Refund Policy</h2>
+<p>At ZUBAIR FINC LLC, we want you to be satisfied with your purchase. If you are not, you may request a return within 30 days of delivery, unless a different period is stated on the product page or required by law.</p>
+<h3>Return eligibility</h3><p>Items should be unused, in their original condition and packaging, with proof of purchase. Please contact us before sending any item back. Any exclusions will be clearly stated before purchase. Your statutory rights are not affected.</p>
+<h3>How to request a return</h3><p>Email us with your order number, the item and the reason for the return. We will provide instructions and the correct return address. Please do not send returns to our registered office without confirmation.</p>
+<h3>Damaged or incorrect items</h3><p>Contact us as soon as possible with your order details and, if possible, photos. We will review the issue and arrange an appropriate replacement or refund, including reasonable return shipping costs where applicable.</p>
+<h3>Return shipping</h3><p>For change-of-mind returns, the customer is responsible for return shipping unless otherwise stated or required by law. We recommend a tracked shipping service.</p>
+<h3>Refunds</h3><p>After receiving and inspecting the returned item, we will notify you of the outcome. Approved refunds are issued to the original payment method within 10 business days, or sooner where required by law. Your bank or payment provider may take additional time to post the refund.</p>
+<p>For return assistance, email <a id="returnEmail"></a>.</p></section>
+<section class="contact" id="contact"><h2>Contact us</h2><p id="address"></p><p id="phone"></p><p id="email"></p><a class="btn" id="mail">Email us</a><a class="btn" id="call">Call us</a></section></main><footer id="foot"></footer>
+<script>
+// ===== BUSINESS INFORMATION: EDIT ONLY THESE VALUES =====
+const BUSINESS_NAME = "ZUBAIR FINC LLC";
+const SERVICE = "E-commerce";
+const PHONE = "+17792840686";
+const ADDRESS = "204 W Ash St, Walsh, CO 81090, USA";
+const EMAIL = "bebi93147@gmail.com";
+// ===== END BUSINESS INFORMATION =====
+document.querySelectorAll("[data-name]").forEach(el=>el.textContent=BUSINESS_NAME);
+document.title=BUSINESS_NAME+" | E-commerce";
+document.getElementById("aboutText").textContent=BUSINESS_NAME+" is an e-commerce business. Contact us for business enquiries.";
+document.getElementById("address").textContent="Address: "+ADDRESS;
+document.getElementById("phone").textContent="Phone: "+PHONE;
+document.getElementById("email").textContent="Email: "+EMAIL;
+document.getElementById("returnEmail").textContent=EMAIL;
+document.getElementById("returnEmail").href="mailto:"+EMAIL;
+document.getElementById("mail").href="mailto:"+EMAIL;
+document.getElementById("call").href="tel:"+PHONE;
+document.getElementById("foot").textContent="© "+new Date().getFullYear()+" "+BUSINESS_NAME;
+</script></body></html>
